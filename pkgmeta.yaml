@@ -1,0 +1,18 @@
+package-as: ChattyLittleNpc_Vanilla_deDE_voiceovers
+
+# The addon folder sits one level down in the repo. The packager copies the
+# repo into ChattyLittleNpc_Vanilla_deDE_voiceovers/, so move the inner folder up to the top of the zip
+# (same as the base ChattyLittleNpc repo); without this the zip is nested twice.
+move-folders:
+  ChattyLittleNpc_Vanilla_deDE_voiceovers/ChattyLittleNpc_Vanilla_deDE_voiceovers: ChattyLittleNpc_Vanilla_deDE_voiceovers
+ignore:
+  - release.py
+  - deploy.py
+  - generate_voiceovers_list.py
+  - README.md
+  - .vscode
+  - .github
+  - .venv
+  - .luarc.json
+  - .gitattributes
+  - ChattyLittleNpc_Vanilla_deDE_voiceovers/.vscode
